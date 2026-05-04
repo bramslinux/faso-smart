@@ -1,0 +1,70 @@
+name: school_flutter
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+  url_launcher: ^6.1.11
+  pdf: ^3.10.0
+  printing: ^5.11.0
+  path_provider: ^2.1.0
+  share_plus: ^7.2.0
+ 
+  
+
+  cupertino_icons: ^1.0.8
+  http: ^1.2.2
+  image_picker: ^1.1.2
+  file_picker: ^10.3.2
+  # Packages pour le glassmorphism et animations
+  glassmorphism: ^3.0.0
+  animated_text_kit: ^4.2.2
+  lottie: ^3.1.2
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+  # Package pour les graphiques
+  fl_chart: ^1.1.1
+  # Package pour Google Maps
+  google_maps_flutter: ^2.5.3
+  shared_preferences: ^2.2.2
+  geolocator: ^13.0.1
+  desktop_multi_window: ^0.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/nombre3.png"
+
+  windows:
+    generate: true
+    image_path: "assets/icons/nombre3.png"
+    icon_size: 256
+
+  web:
+    generate: true
+    image_path: "assets/icons/nombre3.png"
+    background_color: "#ffffff"
+    theme_color: "#ffffff"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/travail3.jpg
+    - assets/images/travail4.jpg
+    - assets/images/bf.png

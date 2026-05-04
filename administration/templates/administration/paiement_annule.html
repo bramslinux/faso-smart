@@ -1,0 +1,29 @@
+<!-- templates/administration/paiement_annule.html -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paiement annulé - SchoolApp</title>
+    <style>
+        /* Même style que ci-dessus mais avec couleur rouge */
+        body { background: linear-gradient(135deg, #f87171 0%, #dc2626 100%); }
+        .icon { background: #ef4444; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="icon">
+            <svg viewBox="0 0 24 24">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </div>
+        <h1>Paiement annulé</h1>
+        <p style="color: #64748b;">La transaction a été annulée</p>
+        <button class="btn" onclick="window.location.href='{{ frontend_url }}'">
+            🔄 Réessayer
+        </button>
+    </div>
+</body>
+</html>

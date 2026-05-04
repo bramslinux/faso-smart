@@ -1,0 +1,37 @@
+je m'appelle sawadogo ibrahim , je suis  un etudiant en informatique . 
+jais travaille sur un systeme de gestion des etablissment scolaire ,  
+je devrais presenter a la solution a un jurer comme bien sur les autres soutenance . 
+ le jury est composer d'un maitre de stage , d'un superviseur , et d'un president du jury et d'un rapporteur , 
+ 
+ je m'appelle sawadogo ibrahim , et jai realiser la soluton avec zonga rachid , 
+ je voudrais la presentation , possible pour cette soutenance , aide moi avec une meilleur stragie proposer moi des exemple que je pourais apprendre et avoir la meilleur presentation . 
+ 
+ iii
+RÉSUMÉ
+L’éducation scolaire constitue un enjeu fondamental pour chaque enfant. Elle nécessite donc une
+très bonne gestion. Avec l’augmentation considérable du nombre d’élèves chaque année, il est
+nécessaire d’avoir une gestion précise des établissements scolaires.
+Face à ce problème, nous avons été amenés au sein de l’entreprise POWERTECH à développer
+une solution visant à une meilleure gestion des établissements scolaires.
+La réalité observée dans la gestion actuelle des établissements est que les outils utilisés sont
+inadaptés et inefficaces. Les élèves doivent toujours se mettre en rang pour payer les frais de
+scolarité, le dépôt physique des dossiers est la seule option pour les demandes, la gestion
+administrative nécessite une automatisation des processus.
+Notre solution contribue à la résolution de tous ces problèmes. Dénommée FasoSmart, notre
+solution inclut des modules de gestion administrative, d’inscription et de dépôt de dossiers en ligne.
+Notre démarche a suivi une méthodologie agile basée sur Scrum et s’est appuyée sur le formalisme
+UML pour la modélisation. Pour l’implémentation, nous avons utilisé des technologies telles que
+Django pour l’API backend et Flutter pour le frontend. Cette synergie technologique a permis de
+concevoir une application répondant aux besoins exprimés.
+La solution proposée inclut une application mobile permettant son utilisation en tout lieu et à tout
+moment.
+À court terme, nous projetons d’intégrer un module de paiement pour les inscriptions et les
+souscriptions et un système permettant la localisation des établissements à proximité.
+À long terme, nous envisageons d’élargir l’application pour qu’elle couvre le primaire et la
+maternelle. Nous prévoyons également d’enrichir la plateforme avec des cours, des exercices, des
+modules d’évaluation et des vidéos éducatives, afin de permettre aux élèves d’apprendre en ligne
+directement depuis l’application.
+Mots-clés : gestion administrative, établissement scolaire, élève.
+
+
+voicie le resumer de ma solution . 
